@@ -1,0 +1,6 @@
+interface:
+  display_name: "Football Tracker"
+  short_description: "News and match updates for football teams"
+  default_prompt: "Use $football-tracker to track football teams and summarize last match, next match, kickoff time, broadcasters, standings, and recent news. Support English and Portuguese output when requested."
+policy:
+  allow_implicit_invocation: true
